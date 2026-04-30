@@ -10,7 +10,8 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
-DATASET_ID = "544c324d-3bee-4bc4-bba7-2acc43b601de"
+DATASET_ID = "f80d34db-c75e-4fa9-8f1b-f25290890dfd"            # primary: "Task 1 AI-Jo"
+FALLBACK_DATASET_ID = "544c324d-3bee-4bc4-bba7-2acc43b601de"   # original Sainte Marie dataset
 OUT = Path(__file__).with_name("wio_odp_intro.ipynb")
 
 
@@ -136,7 +137,11 @@ cells: list[dict] = [
         "If you ever want to look at a different dataset, just change the value of `DATASET_ID`.",
     ),
     code(
-        f'DATASET_ID = "{DATASET_ID}"',
+        f'DATASET_ID = "{DATASET_ID}"  # primary',
+        "",
+        "# FALLBACK — the original public version of the same data. If the primary",
+        "# dataset above ever becomes unavailable, change DATASET_ID to this value.",
+        f'FALLBACK_DATASET_ID = "{FALLBACK_DATASET_ID}"',
         "",
         "try:",
         "    dataset = odp.dataset(DATASET_ID)",
