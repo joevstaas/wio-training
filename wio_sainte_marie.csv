@@ -1,0 +1,12 @@
+name,description,geometry
+"Sainte Marie Channel study area","Shallow channel between Île Sainte-Marie and the Madagascar mainland, a major Southern Hemisphere humpback whale breeding ground active July–September","POLYGON((49.70 -16.80, 50.05 -16.80, 50.05 -17.40, 49.70 -17.40, 49.70 -16.80))"
+"Antafianambo mother & calf","Female humpback resting in shallow water with a young calf logging beside her, classic nursery behavior",POINT(49.86 -17.10)
+"La Crique heat run","Surface-active group of 5 male humpbacks jostling around a single female, lots of pec slaps",POINT(49.83 -16.95)
+"Île aux Nattes singer","Hydrophone deployment picked up a long, structured humpback song from a lone male near the south pass",POINT(50.00 -17.36)
+"Ambodiatafana breach session","Repeated full-body humpback breaches over ~20 minutes, possibly a sub-adult showing off",POINT(49.92 -17.22)
+"Channel spinners","Pod of ~30 spinner dolphins porpoising north up the channel at dawn",POINT(49.78 -17.05)
+"Pointe Albrand bottlenose","Resident group of ~8 Indo-Pacific bottlenose dolphins foraging along the reef edge, two with distinctive notched fins",POINT(49.97 -16.88)
+"Soanambo turtle nest","Fresh green turtle nesting track and covered nest above the high-tide line, no female sighted",POINT(49.93 -17.05)
+"Reef cleaning station","Two reef mantas circling a bommie with cleaner wrasse, stayed for ~15 minutes",POINT(49.95 -17.30)
+"Ambodifotatra reef transect","50m coral transect, ~40% live coral cover, some bleaching on the upper plates",POINT(49.82 -17.08)
+"Pirogue fishery encounter","Two pirogues handlining for kingfish on the mainland-side dropoff, friendly chat about whale season timing",POINT(49.74 -17.20)
